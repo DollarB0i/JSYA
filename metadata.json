@@ -1,0 +1,6 @@
+{
+  "name": "FairTab — Group Bill Splitter",
+  "description": "Split restaurant checks, shared dishes, tax, tips, and extra charges fairly among friends with exact cent-level math.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
